@@ -1,5 +1,5 @@
 import { zodResolver } from "@hookform/resolvers/zod";
-import type { Meta } from "@storybook/react-webpack5";
+import type { Meta } from "@storybook/react-vite";
 
 import HookFormDecorator from "@/decorators/HookFormDecorator";
 import { Season } from "@/helpers/options";

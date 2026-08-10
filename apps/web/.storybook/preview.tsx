@@ -1,11 +1,11 @@
-import type { Preview } from "@storybook/react-webpack5";
+import type { Preview } from "@storybook/react-vite";
 
 const preview: Preview = {
   parameters: {
     controls: {
       matchers: {
         color: /(background|color)$/i,
-        date: /(Date|At)$/i,
+        date: /Date$/i,
       },
     },
   },
