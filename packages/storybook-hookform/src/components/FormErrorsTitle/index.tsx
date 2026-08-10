@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { FieldValues, FormState } from "react-hook-form";
-import { useTheme } from "storybook/internal/theming";
 import { useChannel } from "storybook/manager-api";
+import { useTheme } from "storybook/theming";
 
 import { EVENT_FORM_STATE_UPDATE } from "../../constants";
 

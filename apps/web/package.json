@@ -2,7 +2,6 @@
   "name": "web",
   "version": "0.1.0",
   "private": true,
-  "type": "module",
   "scripts": {
     "build": "storybook build",
     "build-storybook": "storybook build",
@@ -14,30 +13,30 @@
   "dependencies": {
     "@emotion/cache": "^11.14.0",
     "@emotion/react": "^11.14.0",
-    "@emotion/styled": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@hookform/error-message": "^2.0.1",
-    "@hookform/resolvers": "^5.2.2",
-    "@mui/icons-material": "^9.0.0",
-    "@mui/material": "^9.0.0",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
-    "react-dropzone": "^14.3.8",
-    "react-hook-form": "^7.73.1",
-    "zod": "^4.3.6"
+    "@hookform/resolvers": "^5.7.1",
+    "@mui/icons-material": "^9.3.1",
+    "@mui/material": "^9.3.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-dropzone": "^20.1.0",
+    "react-hook-form": "^7.85.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@repo/eslint-config": "*",
     "@repo/storybook-hookform": "*",
     "@repo/typescript-config": "*",
-    "@storybook/addon-docs": "^10.3.5",
-    "@storybook/addon-webpack5-compiler-swc": "^4.0.3",
-    "@storybook/react-webpack5": "^10.3.5",
+    "@storybook/addon-docs": "^10.5.7",
+    "@storybook/react-vite": "^10.5.7",
     "@types/node": "^24",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "eslint-plugin-storybook": "10.3.5",
-    "storybook": "^10.3.5",
-    "tsconfig-paths-webpack-plugin": "^4.2.0",
-    "typescript": "^6.0.3"
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vitejs/plugin-react": "^6.0.5",
+    "eslint-plugin-storybook": "10.5.7",
+    "storybook": "^10.5.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.2.1"
   }
 }

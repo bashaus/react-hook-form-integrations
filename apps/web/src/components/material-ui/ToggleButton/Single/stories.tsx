@@ -1,5 +1,5 @@
 import { zodResolver } from "@hookform/resolvers/zod";
-import type { Meta } from "@storybook/react-webpack5";
+import type { Meta } from "@storybook/react-vite";
 
 import HookFormDecorator from "@/decorators/HookFormDecorator";
 
@@ -15,7 +15,13 @@ export const Single = {
   decorators: [
     HookFormDecorator(
       {
-        resolver: zodResolver(muiToggleButtonSchema),
+        resolver: zodResolver(muiToggleButtonSchema, {
+          error: (issue) => {
+            if (issue.code === "invalid_value") {
+              return "Please select an option";
+            }
+          },
+        }),
       },
       {
         githubPath: "material-ui/ToggleButton/Single",
